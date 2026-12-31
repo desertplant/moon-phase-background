@@ -1,0 +1,22 @@
+# High-detail wallpaper design. moonback detects the display size automatically.
+# First run downloads about 128 MB of 4K maps; subsequent runs reuse that cache.
+[scene]
+offline = false
+
+[moon]
+map_size = "4k"
+elevation_size = "auto"
+
+[sky]
+style = "constellations"         # Faint lines, without constellation names.
+
+[constellations]
+highlight = false
+line_color = "#32465e"
+line_width = 1.0
+
+[caption]
+mode = "phase"                  # Phase and age only; no extra details.
+
+[features]
+enabled = false

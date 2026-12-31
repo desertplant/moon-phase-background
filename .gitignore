@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+/build/
+/dist/
+/target/
+*.egg-info/
+
+# Local configuration
+/.aws/
+/.env
+/.env.*
+.DS_Store
+Thumbs.db
+
+# Generated wallpapers
+/back.png
+/preview.png
+/moon-*.png
+
+/.comparisons/

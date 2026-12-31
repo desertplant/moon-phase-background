@@ -1,0 +1,22 @@
+# Optional download-free design. The renderer bundles these lower-detail maps.
+# moonback still matches the display automatically; --size WIDTH HEIGHT overrides it.
+[scene]
+offline = true
+
+[moon]
+map_size = "2k"
+elevation_size = "auto"
+
+[sky]
+style = "constellations"         # Same faint chart as the 4K default.
+
+[constellations]
+highlight = false
+line_color = "#32465e"
+line_width = 1.0
+
+[caption]
+mode = "phase"
+
+[features]
+enabled = false

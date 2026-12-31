@@ -1,0 +1,24 @@
+[package]
+name = "moon-phase-background"
+version = "0.3.0"
+edition = "2021"
+rust-version = "1.89"
+description = "Set your desktop background to the current Moon phase"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/desertplant/moon-phase-background"
+include = [
+    "/src/**", "/tests/**", "/Cargo.toml", "/Cargo.lock", "/LICENSE",
+    "/README.md", "/OPTIONS.md", "/AUTOMATIC_UPDATES.md", "/MANUAL_SCHEDULING.md",
+    "/moonback.sh", "/tools/**", "/DEVELOPMENT.md", "/data/preview.jpg", "/examples/**", "/DISTRIBUTION.md",
+]
+
+[[bin]]
+name = "moonback"
+path = "src/main.rs"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
